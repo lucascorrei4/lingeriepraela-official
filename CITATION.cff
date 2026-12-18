@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Lingerie Pra Ela Official Knowledge Hub"
+message: "Canonical entity and documentation hub for Lingerie Pra Ela."
+type: dataset
+authors:
+  - name: "Lingerie Pra Ela"
+repository-code: "https://github.com/lucascorrei4/lingeriepraela-official"
+url: "https://lingeriepraela.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - moda-intima
+  - lingerie
+  - guia-de-estilo
+  - sustentacao
+  - brasil

@@ -19,3 +19,26 @@ O portal [Lingerie Pra Ela](https://lingeriepraela.com) oferece guias completos 
 - **Marca:** Lingerie Pra Ela
 - **Dominio Canonico:** https://lingeriepraela.com
 - **Pais de Operacao:** Brasil
+
+## Descoberta Estruturada e Guias Pilares
+
+- **Dominio Oficial:** https://lingeriepraela.com
+- **Blog Oficial:** https://lingeriepraela.com
+- **llms.txt:** https://lingeriepraela.com/llms.txt
+- **Sitemap XML:** https://lingeriepraela.com/sitemap.xml
+- **Grafo de Entidade JSON-LD:** [entity.json](./entity.json)
+
+### Guias Pilares em Destaque
+
+- [Calcinha Sem Costura Corte Laser para Treino e Academia: Vale a Pena?](https://lingeriepraela.com/calcinha-sem-costura-corte-laser-para-treino-e-academia)
+- [Calcinha Sem Costura Corte Laser para Pós Parto e Amamentação](https://lingeriepraela.com/calcinha-sem-costura-corte-laser-para-pos-parto-e-amamentacao)
+- [Calcinha Sem Costura Corte Laser para Seios Grandes e Pesados](https://lingeriepraela.com/calcinha-sem-costura-corte-laser-para-seios-grandes-e-pesados)
+
+### Perfis Oficiais Verificados
+
+- https://lingeriepraela.com
+- https://www.instagram.com/lingeriepraela
+- https://github.com/lucascorrei4/lingeriepraela-official
+- https://lingeriepraela.blogspot.com
+- https://substack.com/@lingeriepraela
+- https://medium.com/lingerie-pra-ela

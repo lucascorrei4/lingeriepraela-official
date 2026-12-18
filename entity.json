@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lingeriepraela.com/#organization",
+      "name": "Lingerie Pra Ela",
+      "legalName": "Lingerie Pra Ela",
+      "url": "https://lingeriepraela.com",
+      "email": "lucascoev+lingeriepraela@gmail.com",
+      "sameAs": [
+        "https://lingeriepraela.com",
+        "https://github.com/lucascorrei4/lingeriepraela-official",
+        "https://www.instagram.com/lingeriepraela",
+        "https://lingeriepraela.blogspot.com",
+        "https://substack.com/@lingeriepraela",
+        "https://medium.com/lingerie-pra-ela"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lingeriepraela.com/#website",
+      "name": "Lingerie Pra Ela",
+      "url": "https://lingeriepraela.com",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://lingeriepraela.com/#organization"
+      }
+    }
+  ]
+}
